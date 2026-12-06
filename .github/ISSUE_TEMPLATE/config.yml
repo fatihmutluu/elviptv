@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: ELV IPTV Website
+    url: https://elviptv.com
+    about: Official homepage, platform guides, and store download links.
+  - name: Frequently Asked Questions
+    url: https://elviptv.com/faq
+    about: Quick answers on formats, ELV Mode, E2EE sync, and supported devices.
+  - name: Support Page
+    url: https://elviptv.com/support
+    about: Contact options and general support resources.

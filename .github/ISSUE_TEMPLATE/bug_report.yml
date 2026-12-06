@@ -1,0 +1,55 @@
+name: Bug Report
+description: Report a playback, UI, sync, or parser issue in ELV IPTV
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve **ELV IPTV**.
+        **Important:** Never paste real M3U URLs, Xtream credentials, Stalker MAC addresses, or private tokens into public issues.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Apple TV (tvOS)
+        - iPhone / iPad (iOS / iPadOS)
+        - Mac (macOS)
+        - Android TV / Google TV
+        - Android Phone / Tablet
+        - Amazon Fire TV / Fire TV Stick
+        - Windows 10 / 11
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App Version & Device Model
+      placeholder: "e.g. v1.0.0 on Apple TV 4K (3rd Gen) / Fire TV Stick 4K Max"
+    validations:
+      required: true
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: Source Type (Optional)
+      options:
+        - M3U / M3U8
+        - Xtream Codes
+        - Stalker / Ministra Portal
+        - XMLTV EPG
+        - Not source-specific
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and the steps to reproduce it.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Privacy & Policy Check
+      options:
+        - label: I removed all real playlist URLs, usernames, passwords, and provider names from this report.
+          required: true
