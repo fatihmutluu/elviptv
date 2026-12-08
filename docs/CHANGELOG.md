@@ -5,10 +5,10 @@ All notable user-facing changes to **ELV IPTV** are documented in this file.
 ## [1.0.0] — Initial Release
 
 ### Platforms
-- **Apple TV (tvOS 15+)**, **iPhone & iPad (iOS/iPadOS 15+)**, and **Mac (macOS)**
-- **Android TV / Google TV** and **Android phones & tablets**
-- **Amazon Fire TV & Fire TV Stick** (optimized for 1 GB RAM sticks, zero Google Mobile Services dependency)
-- **Windows 10 & Windows 11 (x64)** desktop application
+- **Apple TV (tvOS 18+)**, **iPhone & iPad (iOS/iPadOS 18+)**, and **Mac (macOS 14+)**
+- **Android TV / Google TV (9+)** and **Android phones & tablets**
+- **Amazon Fire TV & Fire TV Stick** (Fire OS 7+, optimized for 1 GB RAM sticks, zero Google Mobile Services dependency)
+- **Windows 10 & Windows 11 (x64)** desktop application — **[Live on Microsoft Store](https://apps.microsoft.com/detail/9NZ745G89H5M)**
 
 ### Highlights
 - **100% Free Forever:** Zero ads, zero subscriptions, zero locked features, and zero tracking SDKs.

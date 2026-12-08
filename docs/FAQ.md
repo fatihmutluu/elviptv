@@ -14,7 +14,7 @@ No. ELV IPTV is a neutral media player utility only. It does not host, provide, 
 
 ### Which devices and platforms does ELV IPTV support?
 
-ELV IPTV runs on Apple TV (tvOS 15+), iPhone and iPad (iOS/iPadOS 15+), Mac (macOS Apple Silicon and Intel), Android TV and Google TV, Android phones and tablets, Amazon Fire TV and Fire TV Stick (including 1 GB RAM models), and Windows 10/11 (x64).
+ELV IPTV runs on Apple TV (tvOS 18+), iPhone and iPad (iOS/iPadOS 18+), Mac (macOS 14+ Apple Silicon and Intel), Android TV and Google TV (9+), Android phones and tablets, Amazon Fire TV and Fire TV Stick (Fire OS 7+, including 1 GB RAM models), and Windows 10/11 (x64 — live on the [Microsoft Store](https://apps.microsoft.com/detail/9NZ745G89H5M)).
 
 ### Which playlist and EPG formats are supported?
 
