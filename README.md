@@ -24,13 +24,14 @@ Cross-platform media player for your own **M3U / M3U8**, **Xtream Codes**, **Sta
 
 ### Official Store Downloads
 
-<a href="https://elviptv.com/apple-tv"><img src="https://img.shields.io/badge/Apple_TV_%26_iOS-App_Store_(In_Review)-111827?style=for-the-badge&logo=apple&logoColor=white" alt="Apple App Store" /></a>
-<a href="https://elviptv.com/macos"><img src="https://img.shields.io/badge/macOS-Mac_App_Store_(In_Review)-111827?style=for-the-badge&logo=apple&logoColor=white" alt="Mac App Store" /></a>
+<a href="https://elviptv.com/apple-tv"><img src="https://img.shields.io/badge/Apple_TV-App_Store_(Live)-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Install ELV IPTV on Apple TV App Store" /></a>
 <a href="https://apps.microsoft.com/detail/9NZ745G89H5M"><img src="https://img.shields.io/badge/Windows_10%2F11-Microsoft_Store_(Live)-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download ELV IPTV on Microsoft Store" /></a>
-<a href="https://elviptv.com/fire-tv"><img src="https://img.shields.io/badge/Fire_TV-Amazon_Appstore_(In_Review)-FF9900?style=for-the-badge&logo=amazon&logoColor=black" alt="Amazon Appstore" /></a>
+<a href="https://www.amazon.com/dp/B0HTZV4VZ4"><img src="https://img.shields.io/badge/Fire_TV-Amazon_Appstore_(Live)-FF9900?style=for-the-badge&logo=amazon&logoColor=black" alt="Download ELV IPTV on Amazon Appstore" /></a>
+<a href="https://elviptv.com/ios"><img src="https://img.shields.io/badge/iPhone_%26_iPad-App_Store_(In_Review)-111827?style=for-the-badge&logo=apple&logoColor=white" alt="iOS App Store" /></a>
+<a href="https://elviptv.com/macos"><img src="https://img.shields.io/badge/macOS-Mac_App_Store_(In_Review)-111827?style=for-the-badge&logo=apple&logoColor=white" alt="Mac App Store" /></a>
 <a href="https://elviptv.com/android-tv"><img src="https://img.shields.io/badge/Android_TV_%26_Mobile-Google_Play_(Coming_Soon)-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Google Play" /></a>
 
-<sub><b>Windows 10/11 is now live on the Microsoft Store.</b> Remaining store badges activate as each storefront approves v1.0.0. Star or watch this repository for release updates.</sub>
+<sub><b>Windows 10/11, Apple TV (tvOS), and Amazon Fire TV are now live.</b> Remaining store badges activate as each storefront completes review. Star or watch this repository for release updates.</sub>
 
 </div>
 
@@ -115,11 +116,11 @@ Cross-platform media player for your own **M3U / M3U8**, **Xtream Codes**, **Sta
 
 | Platform | Devices & Requirements | Platform Guide |
 | :--- | :--- | :--- |
-| **Apple TV** | Apple TV HD & Apple TV 4K (tvOS 18+) with Siri Remote focus | [elviptv.com/apple-tv](https://elviptv.com/apple-tv) |
+| **Apple TV** | Apple TV HD & Apple TV 4K (tvOS 18+) with Siri Remote focus — **[Live on Apple TV App Store](https://elviptv.com/apple-tv)** | [elviptv.com/apple-tv](https://elviptv.com/apple-tv) |
 | **iPhone & iPad** | iOS & iPadOS 18+ with touch UI, PiP, and unlimited offline VOD downloads | [elviptv.com/ios](https://elviptv.com/ios) |
 | **Mac** | macOS 14+ (Apple Silicon & Intel) native desktop experience | [elviptv.com/macos](https://elviptv.com/macos) |
 | **Android TV & Android** | Android TV 9+, Google TV, Android phones & tablets | [elviptv.com/android-tv](https://elviptv.com/android-tv) |
-| **Amazon Fire TV** | Fire TV & Fire TV Stick (Fire OS 7+, optimized for 1 GB RAM sticks, Zero-GMS) | [elviptv.com/fire-tv](https://elviptv.com/fire-tv) |
+| **Amazon Fire TV** | Fire TV & Fire TV Stick (Fire OS 7+, optimized for 1 GB RAM sticks, Zero-GMS) — **[Live on Amazon Appstore](https://www.amazon.com/dp/B0HTZV4VZ4)** | [elviptv.com/fire-tv](https://elviptv.com/fire-tv) |
 | **Windows** | Windows 10 & Windows 11 (x64) native desktop player — **[Live on Microsoft Store](https://apps.microsoft.com/detail/9NZ745G89H5M)** | [elviptv.com/windows](https://elviptv.com/windows) |
 
 ---
